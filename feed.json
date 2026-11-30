@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "genres": [
   "Horror",
   "Gothic",
@@ -345,6 +345,32 @@
    ]
   },
   {
+   "id": "9780593973868",
+   "work": "h2660649",
+   "title": "Emily Wilde's History of Dark Faerie",
+   "subtitle": null,
+   "author": "Heather Fawcett",
+   "series": "Emily Wilde",
+   "series_no": "4",
+   "release": "2027-01-19",
+   "release_precision": "day",
+   "genres": [
+    "Fantasy"
+   ],
+   "desc": "Driven by an insatiable scientific curiosity, Emily Wilde has made a name for herself as the world’s foremost scholar of faeries. Along the way, she’s rescued a faerie kingdom and helped her now-husband—fellow professor Wendell Bambleby, dashing and infuriating in equal measure—regain his throne. And while understanding her fellow mortals has never been her strong suit, she’s also made a small number of friends. But two years later, one of those friends goes missing in the beautiful but faerie-haunted Black Forest in Germany, a region of picturesque villages and sinister Folk. And if she’s to save him, Emily will have to reckon with the darker side of her own nature, and how ruthless she’s prepared to be to solve the most tantalizing of scholarly mysteries: the history of the ancient and long-lost realm she’s named Dark Faerie, the only place the Folk fear. But Emily is not alone—she has her beloved Wendell, and her niece Ariadne, who hopes to follow in her footsteps. Told from the perspective of all three characters, this installment of the Emily Wilde series opens a magical portal to the most wondrous and dread faerie realm of all.",
+   "publisher": null,
+   "isbn13": "9780593973868",
+   "cover": "covers/9780593973868.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 13,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
    "id": "9781668088371",
    "work": "h2772334",
    "title": "The Last Days of Vic & Coco",
@@ -365,7 +391,7 @@
     "Most Anticipated",
     "Popular in Queer"
    ],
-   "rank": 13,
+   "rank": 14,
    "sources": [
     "gr",
     "hc"
@@ -391,7 +417,7 @@
    "labels": [
     "Most Anticipated"
    ],
-   "rank": 14,
+   "rank": 15,
    "sources": [
     "gr",
     "hc"
@@ -414,32 +440,6 @@
    "publisher": null,
    "isbn13": "9781464292019",
    "cover": "covers/9781464292019.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 15,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9780593973868",
-   "work": "h2660649",
-   "title": "Emily Wilde's History of Dark Faerie",
-   "subtitle": null,
-   "author": "Heather Fawcett",
-   "series": "Emily Wilde",
-   "series_no": "4",
-   "release": "2027-01-19",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "Driven by an insatiable scientific curiosity, Emily Wilde has made a name for herself as the world’s foremost scholar of faeries. Along the way, she’s rescued a faerie kingdom and helped her now-husband—fellow professor Wendell Bambleby, dashing and infuriating in equal measure—regain his throne. And while understanding her fellow mortals has never been her strong suit, she’s also made a small number of friends. But two years later, one of those friends goes missing in the beautiful but faerie-haunted Black Forest in Germany, a region of picturesque villages and sinister Folk. And if she’s to save him, Emily will have to reckon with the darker side of her own nature, and how ruthless she’s prepared to be to solve the most tantalizing of scholarly mysteries: the history of the ancient and long-lost realm she’s named Dark Faerie, the only place the Folk fear. But Emily is not alone—she has her beloved Wendell, and her niece Ariadne, who hopes to follow in her footsteps. Told from the perspective of all three characters, this installment of the Emily Wilde series opens a magical portal to the most wondrous and dread faerie realm of all.",
-   "publisher": null,
-   "isbn13": "9780593973868",
-   "cover": "covers/9780593973868.jpg",
    "labels": [
     "Most Anticipated"
    ],
@@ -487,16 +487,43 @@
    "release": "2027-03-23",
    "release_precision": "day",
    "genres": [
-    "Other"
+    "Horror"
    ],
-   "desc": "",
+   "desc": "Samantha sleepwalks. Ever since she was traumatized by a cruel incident as a teenager, she's woken up with raw, bleeding fingertips, unexplained bruises, and memory gaps.But after twenty years, she has learned how to control it. By day, Samantha is a nurse. By night, she has a deadly secret: when she kills, the sleepwalking stops and her nights grow quiet. Her victims are predators, abusers, men who deserve it. Or so she tells herself.But when bodies begin to surface that she doesn't remember killing, and a darkly charming stranger enters her life, Sam is forced to confront a terrifying possibility: what if the most dangerous thing about her isn't what she does awake--but what she does while asleep?Dark, twist-packed, and impossible to put down, The Sleepwalker is a psychological thriller about secrets, obsession, and how far we'll go to justify our darkest desires.",
    "publisher": null,
    "isbn13": "9781615955985",
    "cover": "covers/9781615955985.jpg",
    "labels": [
-    "Most Anticipated"
+    "Most Anticipated",
+    "Popular in Horror"
    ],
    "rank": 18,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781464264610",
+   "work": "h2478760",
+   "title": "Beneath a Midnight Moon",
+   "subtitle": null,
+   "author": "Catherine Cowles",
+   "series": "Starlight Grove",
+   "series_no": "3",
+   "release": "2026-11-16",
+   "release_precision": "day",
+   "genres": [
+    "Other"
+   ],
+   "desc": "Book 3 in the Starlight Grove series about Maverick and Aster.",
+   "publisher": null,
+   "isbn13": "9781464264610",
+   "cover": "covers/9781464264610.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 19,
    "sources": [
     "gr",
     "hc"
@@ -521,36 +548,6 @@
    "cover": "covers/9798217092802.jpg",
    "labels": [
     "Most Anticipated"
-   ],
-   "rank": 19,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250484963",
-   "work": "h2581143",
-   "title": "Deathsworn",
-   "subtitle": null,
-   "author": "Meg Smitherman",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-12",
-   "release_precision": "day",
-   "genres": [
-    "Gothic",
-    "Fantasy",
-    "Dark Fantasy"
-   ],
-   "desc": "The Knight and the Moth meets Phantasma in this spellbinding gothic, enemies-to-lovers tale of life, death, and the dangerous bond between two sworn rivals. Jonquil Foye wields the power of Life. Her sworn enemy, Edmund Blackburn, wields the power of Death. On the battlefield, they clash in a deadly duel meant to decide the fate of their warring cities—until their magics entwine and create a volatile being so powerful it drags them both deep into Death itself. Forced into a reluctant truce, Jonquil and Edmund must navigate the treacherous underworld and confront the horrifying consequences of their own creation. As time runs out, their alliance sparks a deeper attraction. But truces are fragile, and Death seems determined to ensure they never return to the land of the living. . . Brutal, gorgeous, and heart-stopping, this gothic dark fantasy romance is perfect for readers who crave high-stakes tension, lushly dark atmospheres, and a slow-burn enemies-to-lovers romance with a touch of horror. Tropes: ✦ True enemies to lovers ⟡ Yearning ✦ Forced proximity ⟡ Gothic Victorian setting ✦ Reylo vibes ⟡ Masked MMC ✦ Life & Death magic",
-   "publisher": null,
-   "isbn13": "9781250484963",
-   "cover": "covers/9781250484963.jpg",
-   "labels": [
-    "Most Anticipated",
-    "Popular in Gothic",
-    "Popular in Dark Fantasy"
    ],
    "rank": 20,
    "sources": [
@@ -586,32 +583,6 @@
    ]
   },
   {
-   "id": "9781464264610",
-   "work": "h2478760",
-   "title": "Beneath a Midnight Moon",
-   "subtitle": null,
-   "author": "Catherine Cowles",
-   "series": "Starlight Grove",
-   "series_no": "3",
-   "release": "2026-11-16",
-   "release_precision": "day",
-   "genres": [
-    "Other"
-   ],
-   "desc": "Book 3 in the Starlight Grove series about Maverick and Aster.",
-   "publisher": null,
-   "isbn13": "9781464264610",
-   "cover": "covers/9781464264610.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 22,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
    "id": "9780593441305",
    "work": "h3008166",
    "title": "Modern Classic",
@@ -633,7 +604,7 @@
     "Most Anticipated",
     "Popular in Literary Fiction"
    ],
-   "rank": 23,
+   "rank": 22,
    "sources": [
     "gr",
     "hc"
@@ -659,33 +630,7 @@
    "labels": [
     "Most Anticipated"
    ],
-   "rank": 24,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9780349444376",
-   "work": "h2915306",
-   "title": "Champagne Problems",
-   "subtitle": null,
-   "author": "Hannah  Grace",
-   "series": "In the Paddock",
-   "series_no": "1",
-   "release": "2027-02-16",
-   "release_precision": "day",
-   "genres": [
-    "Other"
-   ],
-   "desc": "",
-   "publisher": null,
-   "isbn13": "9780349444376",
-   "cover": "covers/9780349444376.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 25,
+   "rank": 23,
    "sources": [
     "gr",
     "hc"
@@ -711,6 +656,62 @@
    "labels": [
     "Most Anticipated",
     "Popular in Horror"
+   ],
+   "rank": 24,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250484963",
+   "work": "h2581143",
+   "title": "Deathsworn",
+   "subtitle": null,
+   "author": "Meg Smitherman",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-12",
+   "release_precision": "day",
+   "genres": [
+    "Gothic",
+    "Fantasy",
+    "Dark Fantasy"
+   ],
+   "desc": "The Knight and the Moth meets Phantasma in this spellbinding gothic, enemies-to-lovers tale of life, death, and the dangerous bond between two sworn rivals. Jonquil Foye wields the power of Life. Her sworn enemy, Edmund Blackburn, wields the power of Death. On the battlefield, they clash in a deadly duel meant to decide the fate of their warring cities—until their magics entwine and create a volatile being so powerful it drags them both deep into Death itself. Forced into a reluctant truce, Jonquil and Edmund must navigate the treacherous underworld and confront the horrifying consequences of their own creation. As time runs out, their alliance sparks a deeper attraction. But truces are fragile, and Death seems determined to ensure they never return to the land of the living. . . Brutal, gorgeous, and heart-stopping, this gothic dark fantasy romance is perfect for readers who crave high-stakes tension, lushly dark atmospheres, and a slow-burn enemies-to-lovers romance with a touch of horror. Tropes: ✦ True enemies to lovers ⟡ Yearning ✦ Forced proximity ⟡ Gothic Victorian setting ✦ Reylo vibes ⟡ Masked MMC ✦ Life & Death magic",
+   "publisher": null,
+   "isbn13": "9781250484963",
+   "cover": "covers/9781250484963.jpg",
+   "labels": [
+    "Most Anticipated",
+    "Popular in Gothic",
+    "Popular in Dark Fantasy"
+   ],
+   "rank": 25,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9780349444376",
+   "work": "h2915306",
+   "title": "Champagne Problems",
+   "subtitle": null,
+   "author": "Hannah  Grace",
+   "series": "In the Paddock",
+   "series_no": "1",
+   "release": "2027-02-16",
+   "release_precision": "day",
+   "genres": [
+    "Other"
+   ],
+   "desc": "",
+   "publisher": null,
+   "isbn13": "9780349444376",
+   "cover": "covers/9780349444376.jpg",
+   "labels": [
+    "Most Anticipated"
    ],
    "rank": 26,
    "sources": [
@@ -798,36 +799,6 @@
    ]
   },
   {
-   "id": "9781638932154",
-   "work": "h2789483",
-   "title": "Hunting Season",
-   "subtitle": null,
-   "author": "Brynne Weaver",
-   "series": "The Seasons of Carnage Trilogy",
-   "series_no": "3",
-   "release": "2027-04-06",
-   "release_precision": "day",
-   "genres": [
-    "Literary Fiction",
-    "Thriller",
-    "Romance"
-   ],
-   "desc": "After her world is torn apart, there’s only one thing on Harper’s mind: Kill Nolan Rhodes. She’s determined to follow his trail and hunt down her traitorous ex-boyfriend. But there’s a problem—the clues don’t add up. And by the time Harper understands the game she’s playing, it may be too late to save her quarry. Her final move? Strike an impossible bargain and break her most sacred vow. And Nolan’s not thrilled with the result. After weeks of captivity and a serious injury, Nolan knows he should run from Cape Carnage. La Plume is a grenade ready to blow his life apart, and Nolan’s last hope is the woman who broke his heart. But their common enemy is a brilliant manipulator who will stop at nothing to bend Harper to his will. Now Nolan must decide: Destroy his obsession with the woman who nearly killed him? Or stand at her side and fight back? Every choice is a risk. Each move is a sacrifice. And in Cape Carnage, love is both the weapon and the moral wound. Hunting Season is a dark romance with mature themes. Please check content warnings at the beginning of the book.",
-   "publisher": null,
-   "isbn13": "9781638932154",
-   "cover": "covers/9781638932154.jpg",
-   "labels": [
-    "Most Anticipated",
-    "Popular in Literary Fiction",
-    "Popular in Thriller"
-   ],
-   "rank": 30,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
    "id": "9781464272080",
    "work": "h2191080",
    "title": "Gravespell",
@@ -847,191 +818,7 @@
    "labels": [
     "Most Anticipated"
    ],
-   "rank": 31,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250420473",
-   "work": "h2186630",
-   "title": "When Shadows Burn",
-   "subtitle": null,
-   "author": "Vanessa Le",
-   "series": "When Shadows Burn Duology",
-   "series_no": "1",
-   "release": "2026-12-01",
-   "release_precision": "month",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "In Yennington, exorcism is a job for two: a demon caller and a demon slayer. Kiet Sren is a hotshot caller despite dropping out of the esteemed Phenbridge University; his blood attracts any demon. Song Sarna is the top slayer of her class; her blade and wit kill any demon. Together, they run Inkspill Agency. When Kiet's estranged family hires them to hunt an aberrant demon, they are propelled into the most dangerous job of their lives — an investigation that could uncover the workings of a deadly group seeking to destroy the university from the inside out. But as their investigation dredges up long-buried history, they discover that the one behind this criminal group is closer to home than they realized, and that perhaps the upstanding Phenbridge University is hiding secrets of its own. To exorcize the aberrant demon and put an end to the deadly possessions, Kiet and Song must decide how much they're willing to bleed: for their families, for their city — and for each other.",
-   "publisher": null,
-   "isbn13": "9781250420473",
-   "cover": "covers/9781250420473.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 32,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "g244447993",
-   "work": "h2485831",
-   "title": "Weak Side",
-   "subtitle": null,
-   "author": "Chelsea Curto",
-   "series": "D.C. Stars",
-   "series_no": "7",
-   "release": "2027-01-01",
-   "release_precision": "month",
-   "genres": [
-    "Romance"
-   ],
-   "desc": "",
-   "publisher": null,
-   "isbn13": null,
-   "cover": "covers/g244447993.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 33,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781516112784",
-   "work": "h2587525",
-   "title": "The Fall of the Crowned King",
-   "subtitle": null,
-   "author": "Amber V. Nicole",
-   "series": "Gods & Monsters",
-   "series_no": "5",
-   "release": "2026-11-24",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "",
-   "publisher": "Kensington",
-   "isbn13": "9781516112784",
-   "cover": "covers/9781516112784.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 34,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250794222",
-   "work": "h1659386",
-   "title": "Chosen Son",
-   "subtitle": null,
-   "author": "Adrienne Young",
-   "series": "Fallen City Duology",
-   "series_no": "2",
-   "release": "2026-12-15",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "When the city fell, Maris lost everything—her freedom, her future, and the man she loved. Now, with Luca trapped behind the gates of Isara, she makes a choice that will change her life forever: to don the armor of the enemy and march back into the heart of the city she was forced to flee. Every step brings her closer to Luca, but also deeper into the blood-soaked machine of war. Inside Isara’s walls, Luca wrestles with a truth more dangerous than any sword. Once the symbol of the Loyal Legion, he has lost the thing he was truly fighting for—Maris. The shift of the war has left him to question whether he has become a pawn of the gods, and with betrayal lurking in every shadow, Luca must decide who he is: the dutiful soldier forged by rebellion, or the man willing to risk everything for love. Across battlefields and through broken temples, Maris and Luca’s treacherous paths through Isara are set to collide. And when the gods demand sacrifice, it comes in a form no one could have expected.",
-   "publisher": null,
-   "isbn13": "9781250794222",
-   "cover": "covers/9781250794222.jpg",
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 35,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250431363",
-   "work": "h2549385",
-   "title": "Birth of the Witch",
-   "subtitle": null,
-   "author": "Nora Roberts",
-   "series": "A Coven of Three Trilogy",
-   "series_no": "1",
-   "release": "2026-11-17",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "Niamh McShane was born a witch and died a witch in the same moment, at the tender age of thirteen. A victim of the madness that spread from Salem Town to her home on Piety Island, her only comfort in her last hours came from the weavers imprisoned with her, who saw within her light and power and gave her some of their own. Over three hundred years later, on the same island, Neve McShane wakes with excitement on her thirteenth birthday and unwraps gifts from her aunts: sneakers, an iPhone, and a stunning antique pendant. Then she receives something else: a revelation that will change her life. Astonished, Neve learns that her aunts’ abilities go beyond simple kitchen magic and the potions they sell in their shop. Their tales of past lives aren’t just whimsical fantasies. They are witches, and so is she. Their lives–past and present–are bound together by that pivotal day centuries ago. Now Neve has been tasked with stopping a growing darkness. To prepare for the dangerous enemy that awaits, Neve hones her skills and searches for clues to aid in her quest. And at night, she dreams of a young man from Ireland whose eyes met with hers for a fateful moment, centuries ago…",
-   "publisher": "Hachette Aotearoa New Zealand",
-   "isbn13": "9781250431363",
-   "cover": null,
-   "labels": [
-    "Most Anticipated"
-   ],
-   "rank": 36,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781464272691",
-   "work": "h2782725",
-   "title": "When They Find Me",
-   "subtitle": null,
-   "author": "Carter   Wilson",
-   "series": null,
-   "series_no": null,
-   "release": "2026-11-10",
-   "release_precision": "day",
-   "genres": [
-    "Thriller"
-   ],
-   "desc": "Expanse, Colorado. Population 313. A town so remote it barely exists on a map—the perfect hiding place for Annie Wolfe and her daughter, Coral. Their cabin is nearly off the grid, and Annie has done everything to keep them safe. Everything. But she knows the people hunting her don't forget. And they don't forgive. Riven knows about survival. She and her family have lived off the land for years, moving like shadows through the wilderness. Now her father has led them to this forgotten town, tracking the man he swears destroyed their lives. The plan is simple: strike fast, take revenge, and disappear. But when Riven knocks on Annie's door, their worlds collide. What follows is darker, stranger, and more dangerous than either woman ever imagined—because the hunt isn't just for vengeance. It's for the truth. And in Expanse, Colorado, the truth can kill.",
-   "publisher": null,
-   "isbn13": "9781464272691",
-   "cover": "covers/9781464272691.jpg",
-   "labels": [
-    "Most Anticipated",
-    "Popular in Thriller"
-   ],
-   "rank": 37,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9780063567146",
-   "work": "h2891449",
-   "title": "My Husband's Family",
-   "subtitle": null,
-   "author": "Kristina Kamen",
-   "series": null,
-   "series_no": null,
-   "release": "2027-03-30",
-   "release_precision": "day",
-   "genres": [
-    "Literary Fiction"
-   ],
-   "desc": "",
-   "publisher": null,
-   "isbn13": "9780063567146",
-   "cover": "covers/9780063567146.jpg",
-   "labels": [
-    "Most Anticipated",
-    "Popular in Literary Fiction"
-   ],
-   "rank": 38,
+   "rank": 30,
    "sources": [
     "gr",
     "hc"
@@ -1057,57 +844,85 @@
    "labels": [
     "Most Anticipated"
    ],
-   "rank": 39,
+   "rank": 31,
    "sources": [
     "gr",
     "hc"
    ]
   },
   {
-   "id": "9781250456571",
-   "work": "h2410128",
-   "title": "This Wretched Alchemy",
+   "id": "g244447993",
+   "work": "h2485831",
+   "title": "Weak Side",
    "subtitle": null,
-   "author": "Tina Mars",
-   "series": "Ruinous Fate Saga",
-   "series_no": "1",
-   "release": "2026-11-10",
+   "author": "Chelsea Curto",
+   "series": "D.C. Stars",
+   "series_no": "7",
+   "release": "2027-01-01",
+   "release_precision": "month",
+   "genres": [
+    "Romance"
+   ],
+   "desc": "",
+   "publisher": null,
+   "isbn13": null,
+   "cover": "covers/g244447993.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 32,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250794222",
+   "work": "h1659386",
+   "title": "Chosen Son",
+   "subtitle": null,
+   "author": "Adrienne Young",
+   "series": "Fallen City Duology",
+   "series_no": "2",
+   "release": "2026-12-15",
    "release_precision": "day",
    "genres": [
     "Fantasy"
    ],
-   "desc": "BETRAYAL. In a fractured realm ruled by warring noble Houses and the tyrannical Prime, the most coveted power lies in god-shards - divine fragments that grant extraordinary abilities to those who possess them. Revel’s brother was murdered in pursuit of one. A DEADLY GAME. For avenging him, Revel’s life is on the line. Forced into a treacherous bargain, she must compete in the Call - a bloody contest of heirs vying for the throne - on behalf of her enemies, and assassinate the realm’s most formidable alchemist, the Warbringer. Victory means her family’s freedom. Failure means death. A MONSTROUS POWER. The Prime sets the heirs on a brutal race to find the god-shard that could shift the balance of the realms. Everyone wants the win, but Revel just wants the kill. Except, the Warbringer isn’t the monster she was promised. Bound by secrets of his own, he is as dangerous as he is disarming. With betrayals mounting and desire warring with duty, Revel must decide who to trust in a game where even the gods have their favorites. This Wretched Alchemy by Tina Mars is a dark, slow-burn enemies-to-lovers romantasy where love and loyalty become the very weapons that could destroy everything. A LOVE THAT CAN CUT DEEPER THAN ANY BLADE.",
-   "publisher": "Saturday Books",
-   "isbn13": "9781250456571",
-   "cover": "covers/9781250456571.jpg",
+   "desc": "When the city fell, Maris lost everything—her freedom, her future, and the man she loved. Now, with Luca trapped behind the gates of Isara, she makes a choice that will change her life forever: to don the armor of the enemy and march back into the heart of the city she was forced to flee. Every step brings her closer to Luca, but also deeper into the blood-soaked machine of war. Inside Isara’s walls, Luca wrestles with a truth more dangerous than any sword. Once the symbol of the Loyal Legion, he has lost the thing he was truly fighting for—Maris. The shift of the war has left him to question whether he has become a pawn of the gods, and with betrayal lurking in every shadow, Luca must decide who he is: the dutiful soldier forged by rebellion, or the man willing to risk everything for love. Across battlefields and through broken temples, Maris and Luca’s treacherous paths through Isara are set to collide. And when the gods demand sacrifice, it comes in a form no one could have expected.",
+   "publisher": null,
+   "isbn13": "9781250794222",
+   "cover": "covers/9781250794222.jpg",
    "labels": [
     "Most Anticipated"
    ],
-   "rank": 40,
+   "rank": 33,
    "sources": [
     "gr",
     "hc"
    ]
   },
   {
-   "id": "9781496753991",
-   "work": "h2801200",
-   "title": "Behind Every Face",
+   "id": "9781516112784",
+   "work": "h2587525",
+   "title": "The Fall of the Crowned King",
    "subtitle": null,
-   "author": "Charlie Donlea",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-26",
+   "author": "Amber V. Nicole",
+   "series": "Gods & Monsters",
+   "series_no": "5",
+   "release": "2026-11-24",
    "release_precision": "day",
    "genres": [
-    "Other"
+    "Fantasy"
    ],
-   "desc": "",
-   "publisher": null,
-   "isbn13": "9781496753991",
-   "cover": "covers/9781496753991.jpg",
-   "labels": [],
-   "rank": 41,
+   "desc": "The highly anticipated new book in the New York Times bestselling Gods & Monsters series! Details to come . . .",
+   "publisher": "Kensington",
+   "isbn13": "9781516112784",
+   "cover": "covers/9781516112784.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 34,
    "sources": [
     "gr",
     "hc"
@@ -1130,8 +945,10 @@
    "publisher": null,
    "isbn13": "9780778308027",
    "cover": "covers/9780778308027.jpg",
-   "labels": [],
-   "rank": 42,
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 35,
    "sources": [
     "gr",
     "hc"
@@ -1154,7 +971,187 @@
    "publisher": null,
    "isbn13": "9781250881175",
    "cover": "covers/9781250881175.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 36,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250420473",
+   "work": "h2186630",
+   "title": "When Shadows Burn",
+   "subtitle": null,
+   "author": "Vanessa Le",
+   "series": "When Shadows Burn Duology",
+   "series_no": "1",
+   "release": "2026-12-01",
+   "release_precision": "month",
+   "genres": [
+    "Fantasy"
+   ],
+   "desc": "In Yennington, exorcism is a job for two: a demon caller and a demon slayer. Kiet Sren is a hotshot caller despite dropping out of the esteemed Phenbridge University; his blood attracts any demon. Song Sarna is the top slayer of her class; her blade and wit kill any demon. Together, they run Inkspill Agency. When Kiet's estranged family hires them to hunt an aberrant demon, they are propelled into the most dangerous job of their lives — an investigation that could uncover the workings of a deadly group seeking to destroy the university from the inside out. But as their investigation dredges up long-buried history, they discover that the one behind this criminal group is closer to home than they realized, and that perhaps the upstanding Phenbridge University is hiding secrets of its own. To exorcize the aberrant demon and put an end to the deadly possessions, Kiet and Song must decide how much they're willing to bleed: for their families, for their city — and for each other.",
+   "publisher": null,
+   "isbn13": "9781250420473",
+   "cover": "covers/9781250420473.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 37,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781496753991",
+   "work": "h2801200",
+   "title": "Behind Every Face",
+   "subtitle": null,
+   "author": "Charlie Donlea",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-26",
+   "release_precision": "day",
+   "genres": [
+    "Other"
+   ],
+   "desc": "",
+   "publisher": null,
+   "isbn13": "9781496753991",
+   "cover": "covers/9781496753991.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 38,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250431363",
+   "work": "h2549385",
+   "title": "Birth of the Witch",
+   "subtitle": null,
+   "author": "Nora Roberts",
+   "series": "A Coven of Three Trilogy",
+   "series_no": "1",
+   "release": "2026-11-17",
+   "release_precision": "day",
+   "genres": [
+    "Fantasy"
+   ],
+   "desc": "Niamh McShane was born a witch and died a witch in the same moment, at the tender age of thirteen. A victim of the madness that spread from Salem Town to her home on Piety Island, her only comfort in her last hours came from the weavers imprisoned with her, who saw within her light and power and gave her some of their own. Over three hundred years later, on the same island, Neve McShane wakes with excitement on her thirteenth birthday and unwraps gifts from her aunts: sneakers, an iPhone, and a stunning antique pendant. Then she receives something else: a revelation that will change her life. Astonished, Neve learns that her aunts’ abilities go beyond simple kitchen magic and the potions they sell in their shop. Their tales of past lives aren’t just whimsical fantasies. They are witches, and so is she. Their lives–past and present–are bound together by that pivotal day centuries ago. Now Neve has been tasked with stopping a growing darkness. To prepare for the dangerous enemy that awaits, Neve hones her skills and searches for clues to aid in her quest. And at night, she dreams of a young man from Ireland whose eyes met with hers for a fateful moment, centuries ago…",
+   "publisher": "Hachette Aotearoa New Zealand",
+   "isbn13": "9781250431363",
+   "cover": null,
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 39,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9780778360100",
+   "work": "h3009848",
+   "title": "She Was Never Here",
+   "subtitle": null,
+   "author": "Lisa Unger",
+   "series": null,
+   "series_no": null,
+   "release": "2027-03-09",
+   "release_precision": "day",
+   "genres": [
+    "Other"
+   ],
+   "desc": "",
+   "publisher": null,
+   "isbn13": "9780778360100",
+   "cover": "covers/9780778360100.jpg",
+   "labels": [
+    "Most Anticipated"
+   ],
+   "rank": 40,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9798217414079",
+   "work": "h2587751",
+   "title": "The Things You'll Never Know",
+   "subtitle": null,
+   "author": "Ashley Audrain",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-12",
+   "release_precision": "day",
+   "genres": [
+    "Other"
+   ],
+   "desc": "",
+   "publisher": null,
+   "isbn13": "9798217414079",
+   "cover": "covers/9798217414079.jpg",
    "labels": [],
+   "rank": 41,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781951936815",
+   "work": "h2493161",
+   "title": "Through the Gathering Storm",
+   "subtitle": null,
+   "author": "Catherine Cowles",
+   "series": "Starlight Grove",
+   "series_no": "4",
+   "release": "2027-03-02",
+   "release_precision": "day",
+   "genres": [
+    "Other"
+   ],
+   "desc": "Book 4 in Starlight Cove series.",
+   "publisher": null,
+   "isbn13": "9781951936815",
+   "cover": "covers/9781951936815.jpg",
+   "labels": [],
+   "rank": 42,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9780063567146",
+   "work": "h2891449",
+   "title": "My Husband's Family",
+   "subtitle": null,
+   "author": "Kristina Kamen",
+   "series": null,
+   "series_no": null,
+   "release": "2027-03-30",
+   "release_precision": "day",
+   "genres": [
+    "Literary Fiction"
+   ],
+   "desc": "",
+   "publisher": null,
+   "isbn13": "9780063567146",
+   "cover": "covers/9780063567146.jpg",
+   "labels": [
+    "Popular in Literary Fiction"
+   ],
    "rank": 43,
    "sources": [
     "gr",
@@ -1212,22 +1209,22 @@
    ]
   },
   {
-   "id": "9798217414079",
-   "work": "h2587751",
-   "title": "The Things You'll Never Know",
+   "id": "9781761635397",
+   "work": "h2621930",
+   "title": "Midnight Rush",
    "subtitle": null,
-   "author": "Ashley Audrain",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-12",
-   "release_precision": "day",
+   "author": "Elsie Silver",
+   "series": "Emerald Lake",
+   "series_no": "2",
+   "release": "2027-04-01",
+   "release_precision": "month",
    "genres": [
-    "Other"
+    "Romance"
    ],
-   "desc": "",
+   "desc": "The second book in the Emerald Lake series by #1 New York Times bestselling author Elsie Silver.",
    "publisher": null,
-   "isbn13": "9798217414079",
-   "cover": "covers/9798217414079.jpg",
+   "isbn13": "9781761635397",
+   "cover": "covers/9781761635397.jpg",
    "labels": [],
    "rank": 46,
    "sources": [
@@ -1236,23 +1233,28 @@
    ]
   },
   {
-   "id": "9781971700014",
-   "work": "h2823731",
-   "title": "The Secrets of Clarence Manor",
+   "id": "9781638932154",
+   "work": "h2789483",
+   "title": "Hunting Season",
    "subtitle": null,
-   "author": "Devney Perry",
-   "series": null,
-   "series_no": null,
-   "release": "2026-11-10",
-   "release_precision": "day",
+   "author": "Brynne Weaver",
+   "series": "The Seasons of Carnage Trilogy",
+   "series_no": "3",
+   "release": "2027-03-01",
+   "release_precision": "month",
    "genres": [
-    "Other"
+    "Literary Fiction",
+    "Thriller",
+    "Romance"
    ],
-   "desc": "",
+   "desc": "After her world is torn apart, there’s only one thing on Harper’s mind: Kill Nolan Rhodes. She’s determined to follow his trail and hunt down her traitorous ex-boyfriend. But there’s a problem—the clues don’t add up. And by the time Harper understands the game she’s playing, it may be too late to save her quarry. Her final move? Strike an impossible bargain and break her most sacred vow. And Nolan’s not thrilled with the result. After weeks of captivity and a serious injury, Nolan knows he should run from Cape Carnage. La Plume is a grenade ready to blow his life apart, and Nolan’s last hope is the woman who broke his heart. But their common enemy is a brilliant manipulator who will stop at nothing to bend Harper to his will. Now Nolan must decide: Destroy his obsession with the woman who nearly killed him? Or stand at her side and fight back? Every choice is a risk. Each move is a sacrifice. And in Cape Carnage, love is both the weapon and the moral wound. Hunting Season is a dark romance with mature themes. Please check content warnings at the beginning of the book.",
    "publisher": null,
-   "isbn13": "9781971700014",
-   "cover": "covers/9781971700014.jpg",
-   "labels": [],
+   "isbn13": "9781638932154",
+   "cover": "covers/9781638932154.jpg",
+   "labels": [
+    "Popular in Literary Fiction",
+    "Popular in Thriller"
+   ],
    "rank": 47,
    "sources": [
     "gr",
@@ -1260,24 +1262,25 @@
    ]
   },
   {
-   "id": "9780778360100",
-   "work": "h3009848",
-   "title": "She Was Never Here",
+   "id": "9781035907144",
+   "work": "h2609620",
+   "title": "The Blade and the Last Sacrifice",
    "subtitle": null,
-   "author": "Lisa Unger",
+   "author": "Elizabeth        May",
    "series": null,
    "series_no": null,
-   "release": "2027-03-09",
+   "release": "2027-02-16",
    "release_precision": "day",
    "genres": [
-    "Other"
+    "Fantasy",
+    "Dark Fantasy"
    ],
-   "desc": "",
+   "desc": "Theodora Devaliant wasn't born to rule-she was born to bleed. The last Anchor of a cursed royal bloodline, her body alone upholds the fragile veil between divine and mortal realms. When her life is threatened and demigods are found slaughtered in her streets, the god-king issues an ultimatum: marry, produce an heir, or watch the realms burn. To ensure she survives long enough to comply, he sends his most lethal Enforcer to guard her. Bastien has spent centuries nursing his hatred for the Devaliant family. Convinced Theodora is behind the murders, he'll use his assignment as her bodyguard to gather proof and watch her empire crumble. But as desire blurs the lines between enemy and ally, the body count rises, and evidence points to a conspiracy that could shatter both their worlds. Because when duty and desire collide, and the veil between gods and humans begins to tear, choosing wrong doesn't just mean death-it means apocalypse.",
    "publisher": null,
-   "isbn13": "9780778360100",
-   "cover": "covers/9780778360100.jpg",
+   "isbn13": "9781035907144",
+   "cover": "covers/9781035907144.jpg",
    "labels": [
-    "Trending"
+    "Popular in Dark Fantasy"
    ],
    "rank": 48,
    "sources": [
@@ -1312,30 +1315,6 @@
    ]
   },
   {
-   "id": "9781951936815",
-   "work": "h2493161",
-   "title": "Through the Gathering Storm",
-   "subtitle": null,
-   "author": "Catherine Cowles",
-   "series": "Starlight Grove",
-   "series_no": "4",
-   "release": "2027-03-02",
-   "release_precision": "day",
-   "genres": [
-    "Other"
-   ],
-   "desc": "Book 4 in Starlight Cove series.",
-   "publisher": null,
-   "isbn13": "9781951936815",
-   "cover": "covers/9781951936815.jpg",
-   "labels": [],
-   "rank": 50,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
    "id": "9781649378736",
    "work": "h2231127",
    "title": "Six Bullets and a Crown",
@@ -1353,55 +1332,7 @@
    "isbn13": "9781649378736",
    "cover": "covers/9781649378736.jpg",
    "labels": [],
-   "rank": 51,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9780008797454",
-   "work": "h2738598",
-   "title": "Elodie and the Dark Lord",
-   "subtitle": null,
-   "author": "Ashley Poston",
-   "series": "A Theory in Curses",
-   "series_no": "1",
-   "release": "2027-03-23",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "Pre-order the first ever cosy academia romantasy from Ashley Poston, bestselling author of The Seven Year Slip, now!",
-   "publisher": null,
-   "isbn13": "9780008797454",
-   "cover": "covers/9780008797454.jpg",
-   "labels": [],
-   "rank": 52,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9781761635397",
-   "work": "h2621930",
-   "title": "Midnight Rush",
-   "subtitle": null,
-   "author": "Elsie Silver",
-   "series": "Emerald Lake",
-   "series_no": "2",
-   "release": "2027-04-01",
-   "release_precision": "month",
-   "genres": [
-    "Romance"
-   ],
-   "desc": "The second book in the Emerald Lake series by #1 New York Times bestselling author Elsie Silver.",
-   "publisher": null,
-   "isbn13": "9781761635397",
-   "cover": "covers/9781761635397.jpg",
-   "labels": [],
-   "rank": 53,
+   "rank": 50,
    "sources": [
     "gr",
     "hc"
@@ -1425,6 +1356,84 @@
    "isbn13": "9798217188864",
    "cover": "covers/9798217188864.jpg",
    "labels": [],
+   "rank": 51,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781844885749",
+   "work": "h2226073",
+   "title": "The Truth About Ruby Cooper",
+   "subtitle": null,
+   "author": "Liz Nugent",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-01",
+   "release_precision": "month",
+   "genres": [
+    "Literary Fiction"
+   ],
+   "desc": "From the international bestselling author of Strange Sally Diamond ‘ I couldn't stop reading! Absolutely a triumph!’ Freida McFadden ‘What a read! A brilliantly dark and tangled web that every reader will be completely ensnared by’ Graham Norton ‘Absolutely gripping. Another utterly compelling, dark and unsettling piece of work that’s going to give me a book hangover for weeks.’ John Marrs --- If my sister hadn’t been beautiful, none of it would have happened. Ruby Cooper and her sister, Erin, live an idyllic life in their close-knit church community in Boston. But when Ruby is sixteen, she is involved in an incident that causes her family’s world to implode. Across decades, the fallout leaves a wake of destruction behind Ruby in Dublin and Erin in Boston. Not that Ruby wants to think about the past. But it can’t stay a secret forever. --- 'Dark, fearless and compelling - unforgettable work from an outstanding and brilliant crime writer.' Jane Casey ‘An absolute belter of a book. Every time I put it down I couldn't wait to get back in. Liz Nugent at her dark and twisty best.’ Louise Kennedy",
+   "publisher": "Unknown",
+   "isbn13": "9781844885749",
+   "cover": "covers/9781844885749.jpg",
+   "labels": [
+    "Popular in Literary Fiction"
+   ],
+   "rank": 52,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9781464264641",
+   "work": "h2791096",
+   "title": "Darling, You're Next",
+   "subtitle": null,
+   "author": "Marlee Bush",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-05",
+   "release_precision": "day",
+   "genres": [
+    "Queer"
+   ],
+   "desc": "Maren Kemp doesn’t believe in love. Life taught her better. But when a kind stranger helps her at her lowest point, something shifts; and when he reappears days later in her grief group, the coincidence feels inevitable. Topher Kowalski is patient, attentive – the kind of man who understands loss and makes Maren feel seen again. For the first time in what feels like forever, she wonders if healing might be possible. Then it begins. Similar habits. Similar memories. The same eerie parallels to Topher’s late fiancée, Abby: a woman who died in a fall that never quite made sense… Abby once believed she’d found perfect love in Topher. Until everything changed… Past and present begin to blur. Two women. One man. One story with too many gaps. Because the closer Maren gets to the truth, the more it feels like she isn’t starting a new love story. She’s stepping into someone else’s ending. And this time, she’s next.",
+   "publisher": null,
+   "isbn13": "9781464264641",
+   "cover": "covers/9781464264641.jpg",
+   "labels": [
+    "Popular in Queer"
+   ],
+   "rank": 53,
+   "sources": [
+    "gr",
+    "hc"
+   ]
+  },
+  {
+   "id": "9798217375202",
+   "work": "h2675440",
+   "title": "Rabbit Rabbit",
+   "subtitle": null,
+   "author": "Jennifer E. Smith",
+   "series": null,
+   "series_no": null,
+   "release": "2026-12-01",
+   "release_precision": "month",
+   "genres": [
+    "Literary Fiction"
+   ],
+   "desc": "As the clock counts down to midnight on New Year’s Eve, Billie — 39, single, an American film editor on a girls’ trip to Florence — makes a this is the year she’s going to have a baby on her own. Less than an hour later, she meets Arthur — 44, single, a Scottish environmentalist celebrating a friend’s stag party — who seems perfect but for his conviction that kids are not for him. Over the course of the next year, Billie finds herself pursuing both versions of her life, moving back and forth between visits to fertility clinics and romantic getaways around the world as she tries to figure out what she wants most. But as she approaches the inevitable fork in the road, she’ll discover that it’s not so easy to follow your heart when it’s pulling you in two very different directions.",
+   "publisher": null,
+   "isbn13": "9798217375202",
+   "cover": "covers/9798217375202.jpg",
+   "labels": [
+    "Popular in Literary Fiction"
+   ],
    "rank": 54,
    "sources": [
     "gr",
@@ -1456,22 +1465,22 @@
    ]
   },
   {
-   "id": "9781250880345",
-   "work": "h3052691",
-   "title": "The Worst Wife",
+   "id": "9781250432698",
+   "work": "h2873804",
+   "title": "What Makes a Monster",
    "subtitle": null,
-   "author": "Amy Tintera",
+   "author": "Emily            Cooper",
    "series": null,
    "series_no": null,
-   "release": "2027-03-02",
+   "release": "2027-02-16",
    "release_precision": "day",
    "genres": [
     "Other"
    ],
    "desc": "",
    "publisher": null,
-   "isbn13": "9781250880345",
-   "cover": "covers/9781250880345.jpg",
+   "isbn13": "9781250432698",
+   "cover": "covers/9781250432698.jpg",
    "labels": [],
    "rank": 56,
    "sources": [
@@ -1504,25 +1513,23 @@
    ]
   },
   {
-   "id": "9781662544675",
-   "work": "h2824396",
-   "title": "One of His",
+   "id": "9780593953747",
+   "work": "h2655551",
+   "title": "The Soul Mate",
    "subtitle": null,
-   "author": "Alina Bellchambers",
-   "series": "A Collector",
-   "series_no": "1",
-   "release": "2027-01-05",
+   "author": "Lana Ferguson",
+   "series": null,
+   "series_no": null,
+   "release": "2026-12-01",
    "release_precision": "day",
    "genres": [
-    "Gothic"
+    "Fantasy"
    ],
-   "desc": "When an artist is kidnapped by a serial killer, she must navigate a deadly game of manipulation and murder to turn captor into captive in a twisted novel of psychological suspense. Eve Farrell is an artist who paints portraits of missing women. Her collection transforms the insensible into something beautiful. In them, her lover, Detective Chris Daniels, sees hope. The seductive serial killer preying on the London art scene sees something far darker. When he kidnaps Eve from a gallery opening, his plan is set in motion. Imprisoned in his basement lair, Eve is to paint portraits of his victims—before and after death—to create a macabre exhibit of his own. Together, they’ll make art like no one has ever seen. But as the remaining canvases fill up, Eve knows she’s running out of time. Between Eve and her captor, a twisted game of obsession, manipulation, and murder has just begun. But there can be only one winner. For Eve, survival and revenge are an art all their own.",
+   "desc": "Single mom and omega Ada Langley has been trying—and failing—to forget the sexy alpha from the bar that she went home with six months ago. So when a trip to the tattoo shop means being surprised by none other than that same alpha, she’s understandably thrown for a loop. Afraid to risk her feelings on an alpha again after one left her heart shattered, Ada wants to keep that night a secret—and in the past. After years of apprenticing in New York, alpha wolf Levi Madden has moved back to his hometown to open a tattoo shop. He’s done his best to let go of that night with the omega from the bar, but he can’t shake the lasting impression she left before disappearing the morning after. When Levi’s aunt recruits his artist alter ego to help save her gallery—the very same one where Ada works—fate gives him a chance to get to know Ada for real this time and, if he’s lucky, win her over. Working together while trying to avoid the growing feelings that took root all those months ago proves difficult, but with every moment spent together, it becomes obvious that Levi is perfect for Ada in every way. Even as guarded as Ada is, it’s not long before they both start to wonder if their chance encounter has led them to their soul mate.",
    "publisher": null,
-   "isbn13": "9781662544675",
-   "cover": "covers/9781662544675.jpg",
-   "labels": [
-    "Popular in Gothic"
-   ],
+   "isbn13": "9780593953747",
+   "cover": "covers/9780593953747.jpg",
+   "labels": [],
    "rank": 58,
    "sources": [
     "gr",
@@ -1530,25 +1537,23 @@
    ]
   },
   {
-   "id": "9781464264641",
-   "work": "h2791096",
-   "title": "Darling, You're Next",
+   "id": "9781250369772",
+   "work": "h2902179",
+   "title": "Scream City",
    "subtitle": null,
-   "author": "Marlee Bush",
+   "author": "Hannah Morrissey",
    "series": null,
    "series_no": null,
-   "release": "2027-01-05",
+   "release": "2027-01-26",
    "release_precision": "day",
    "genres": [
-    "Queer"
+    "Other"
    ],
-   "desc": "Maren Kemp doesn’t believe in love. Life taught her better. But when a kind stranger helps her at her lowest point, something shifts; and when he reappears days later in her grief group, the coincidence feels inevitable. Topher Kowalski is patient, attentive – the kind of man who understands loss and makes Maren feel seen again. For the first time in what feels like forever, she wonders if healing might be possible. Then it begins. Similar habits. Similar memories. The same eerie parallels to Topher’s late fiancée, Abby: a woman who died in a fall that never quite made sense… Abby once believed she’d found perfect love in Topher. Until everything changed… Past and present begin to blur. Two women. One man. One story with too many gaps. Because the closer Maren gets to the truth, the more it feels like she isn’t starting a new love story. She’s stepping into someone else’s ending. And this time, she’s next.",
+   "desc": "",
    "publisher": null,
-   "isbn13": "9781464264641",
-   "cover": "covers/9781464264641.jpg",
-   "labels": [
-    "Popular in Queer"
-   ],
+   "isbn13": "9781250369772",
+   "cover": "covers/9781250369772.jpg",
+   "labels": [],
    "rank": 59,
    "sources": [
     "gr",
@@ -1582,56 +1587,6 @@
    ]
   },
   {
-   "id": "9798217375202",
-   "work": "h2675440",
-   "title": "Rabbit Rabbit",
-   "subtitle": null,
-   "author": "Jennifer E. Smith",
-   "series": null,
-   "series_no": null,
-   "release": "2026-12-01",
-   "release_precision": "month",
-   "genres": [
-    "Literary Fiction"
-   ],
-   "desc": "As the clock counts down to midnight on New Year’s Eve, Billie — 39, single, an American film editor on a girls’ trip to Florence — makes a this is the year she’s going to have a baby on her own. Less than an hour later, she meets Arthur — 44, single, a Scottish environmentalist celebrating a friend’s stag party — who seems perfect but for his conviction that kids are not for him. Over the course of the next year, Billie finds herself pursuing both versions of her life, moving back and forth between visits to fertility clinics and romantic getaways around the world as she tries to figure out what she wants most. But as she approaches the inevitable fork in the road, she’ll discover that it’s not so easy to follow your heart when it’s pulling you in two very different directions.",
-   "publisher": null,
-   "isbn13": "9798217375202",
-   "cover": "covers/9798217375202.jpg",
-   "labels": [
-    "Popular in Literary Fiction"
-   ],
-   "rank": 61,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
-   "id": "9780593953747",
-   "work": "h2655551",
-   "title": "The Soul Mate",
-   "subtitle": null,
-   "author": "Lana Ferguson",
-   "series": null,
-   "series_no": null,
-   "release": "2026-12-01",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy"
-   ],
-   "desc": "Single mom and omega Ada Langley has been trying—and failing—to forget the sexy alpha from the bar that she went home with six months ago. So when a trip to the tattoo shop means being surprised by none other than that same alpha, she’s understandably thrown for a loop. Afraid to risk her feelings on an alpha again after one left her heart shattered, Ada wants to keep that night a secret—and in the past. After years of apprenticing in New York, alpha wolf Levi Madden has moved back to his hometown to open a tattoo shop. He’s done his best to let go of that night with the omega from the bar, but he can’t shake the lasting impression she left before disappearing the morning after. When Levi’s aunt recruits his artist alter ego to help save her gallery—the very same one where Ada works—fate gives him a chance to get to know Ada for real this time and, if he’s lucky, win her over. Working together while trying to avoid the growing feelings that took root all those months ago proves difficult, but with every moment spent together, it becomes obvious that Levi is perfect for Ada in every way. Even as guarded as Ada is, it’s not long before they both start to wonder if their chance encounter has led them to their soul mate.",
-   "publisher": null,
-   "isbn13": "9780593953747",
-   "cover": "covers/9780593953747.jpg",
-   "labels": [],
-   "rank": 62,
-   "sources": [
-    "gr",
-    "hc"
-   ]
-  },
-  {
    "id": "9781496764904",
    "work": "h2939341",
    "title": "To the Rotting End",
@@ -1649,33 +1604,34 @@
    "isbn13": "9781496764904",
    "cover": "covers/9781496764904.jpg",
    "labels": [],
-   "rank": 63,
+   "rank": 61,
    "sources": [
     "gr",
     "hc"
    ]
   },
   {
-   "id": "9781250369772",
-   "work": "h2902179",
-   "title": "Scream City",
+   "id": "9781335002693",
+   "work": "h2324909",
+   "title": "Unrivaled",
    "subtitle": null,
-   "author": "Hannah Morrissey",
+   "author": "Rachel Reid",
    "series": null,
    "series_no": null,
-   "release": "2027-01-26",
+   "release": "2027-06-01",
    "release_precision": "day",
    "genres": [
-    "Other"
+    "Queer"
    ],
-   "desc": "",
+   "desc": "For the first time in their professional hockey careers, Ilya Rozanov and Shane Hollander have nothing to hide. For more than a decade, they kept their love a secret, but now they're out, married, and even playing on the same team. The support is incredible. Most of the time. They've gotten a lot of love from fans who are thrilled for them. But some people in the hockey world are still reeling from their relationship reveal, and the backlash—led by popular hockey podcast Top Shelf and the #TakeBackHockey movement—is getting louder. Ilya and Shane are finally able to stand together in the light, the way they'd always wanted. And now they might be facing their biggest challenge yet.",
    "publisher": null,
-   "isbn13": "9781250369772",
-   "cover": "covers/9781250369772.jpg",
-   "labels": [],
-   "rank": 64,
+   "isbn13": "9781335002693",
+   "cover": "covers/9781335002693.jpg",
+   "labels": [
+    "Popular in Queer"
+   ],
+   "rank": 62,
    "sources": [
-    "gr",
     "hc"
    ]
   },
@@ -1699,10 +1655,9 @@
    "isbn13": "9781638492993",
    "cover": "covers/9781638492993.jpg",
    "labels": [
-    "Popular in Literary Fiction",
     "Popular in Thriller"
    ],
-   "rank": 65,
+   "rank": 63,
    "sources": [
     "hc"
    ]
@@ -1727,7 +1682,7 @@
    "labels": [
     "Popular in Nonfiction"
    ],
-   "rank": 66,
+   "rank": 64,
    "sources": [
     "hc"
    ]
@@ -1752,7 +1707,7 @@
    "labels": [
     "Popular in Sci-Fi"
    ],
-   "rank": 67,
+   "rank": 65,
    "sources": [
     "hc"
    ]
@@ -1779,7 +1734,7 @@
    "labels": [
     "Popular in Queer"
    ],
-   "rank": 68,
+   "rank": 66,
    "sources": [
     "hc"
    ]
@@ -1807,7 +1762,7 @@
     "Popular in Nonfiction",
     "Popular in Historical"
    ],
-   "rank": 69,
+   "rank": 67,
    "sources": [
     "hc"
    ]
@@ -1833,7 +1788,32 @@
    "labels": [
     "Popular in Queer"
    ],
-   "rank": 70,
+   "rank": 68,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781529969344",
+   "work": "h2633843",
+   "title": "Paradox Inc",
+   "subtitle": null,
+   "author": "Forrest Brazeal",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-19",
+   "release_precision": "day",
+   "genres": [
+    "Sci-Fi"
+   ],
+   "desc": "When Davis Kennedy interviews at a mysterious new startup called Paradox Inc., he’s startled to find the venue is in the past. Silicon Valley’s emerging “temporal engineering” sector has just cracked time travel, and companies are racing to exploit it for productivity hacks that would make Steve Jobs’s head spin. Despite initial hesitations, Davis takes the job—only to find himself at the center of a frenzied tech arms race to bring consumer time travel to market. As corporate recklessness fractures reality itself, Davis struggles to clean up his colleagues’ messes. Even worse, his billionaire founder isn’t just in it for the science—he has far more sinister plans. If he gains control of the future, it might already be too late to stop him. Told in a mockumentary style with rotating POVs, PARADOX INC. follows Davis; Gloria, an executive at a rival tech firm battling time travel-induced chaos; and Lena, a journalist profiling Paradox Inc.'s founder, only to uncover a much larger conspiracy.",
+   "publisher": null,
+   "isbn13": "9781529969344",
+   "cover": "covers/9781529969344.jpg",
+   "labels": [
+    "Popular in Sci-Fi"
+   ],
+   "rank": 69,
    "sources": [
     "hc"
    ]
@@ -1858,7 +1838,7 @@
    "labels": [
     "Popular in Sci-Fi"
    ],
-   "rank": 71,
+   "rank": 70,
    "sources": [
     "hc"
    ]
@@ -1883,6 +1863,34 @@
    "cover": "covers/9781250428813.jpg",
    "labels": [
     "Popular in Queer"
+   ],
+   "rank": 71,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250333797",
+   "work": "h3094984",
+   "title": "Bastards",
+   "subtitle": null,
+   "author": "Jay Kristoff",
+   "series": null,
+   "series_no": null,
+   "release": "2027-05-20",
+   "release_precision": "day",
+   "genres": [
+    "Horror",
+    "Fantasy",
+    "Dark Fantasy"
+   ],
+   "desc": "Liandra d’Helene is a captain of the Empress’s Hand; a cadre of halfblooded angels safeguarding the Imperium from infernal magics and monsters. But a mission gone wrong sees her comrades slaughtered, her command stripped, and her reputation shattered. Now she has but one path back to grace – leadership of a motley crew of villains, killers and half-demons, tasked with a quest too perilous for soldiers of the Imperium to risk their lives on. A murderer cursed with eternal life, a corpse animated by the abyss, a summoner of horrors from the hells, an incubus with appetites to make a harlot blush, an infamous pyromancer of the cult infernal, and a hellhound trapped in the body of a pug – these are the soldiers Liandra is given to fight her battles. And few expect her to win. Yet evil does not die, but only waits, and the Everwar can never truly end. When Lia and her company uncover a plot to unleash the powers of hell upon the world once more, the Enlightenment teeters on the edge of a knife. But can the fate of the world be entrusted to a pack of complete bastards? Bastards is book one of a dark illustrated epic fantasy trilogy; the drunk, punchy and slightly randy stepchild of Suicide Squad and Game of Thrones.",
+   "publisher": null,
+   "isbn13": "9781250333797",
+   "cover": "covers/9781250333797.jpg",
+   "labels": [
+    "Popular in Horror",
+    "Popular in Dark Fantasy"
    ],
    "rank": 72,
    "sources": [
@@ -1915,58 +1923,6 @@
    ]
   },
   {
-   "id": "9781035907144",
-   "work": "h2609620",
-   "title": "The Blade and the Last Sacrifice",
-   "subtitle": null,
-   "author": "Elizabeth May",
-   "series": null,
-   "series_no": null,
-   "release": "2027-02-16",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy",
-    "Dark Fantasy"
-   ],
-   "desc": "Theodora Devaliant wasn't born to rule-she was born to bleed. The last Anchor of a cursed royal bloodline, her body alone upholds the fragile veil between divine and mortal realms. When her life is threatened and demigods are found slaughtered in her streets, the god-king issues an ultimatum: marry, produce an heir, or watch the realms burn. To ensure she survives long enough to comply, he sends his most lethal Enforcer to guard her. Bastien has spent centuries nursing his hatred for the Devaliant family. Convinced Theodora is behind the murders, he'll use his assignment as her bodyguard to gather proof and watch her empire crumble. But as desire blurs the lines between enemy and ally, the body count rises, and evidence points to a conspiracy that could shatter both their worlds. Because when duty and desire collide, and the veil between gods and humans begins to tear, choosing wrong doesn't just mean death-it means apocalypse.",
-   "publisher": null,
-   "isbn13": "9781035907144",
-   "cover": "covers/9781035907144.jpg",
-   "labels": [
-    "Popular in Dark Fantasy"
-   ],
-   "rank": 74,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250386441",
-   "work": "h1219161",
-   "title": "The Judgement of Needles",
-   "subtitle": null,
-   "author": "Nghi Vo",
-   "series": null,
-   "series_no": null,
-   "release": "2027-05-04",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy",
-    "Queer"
-   ],
-   "desc": "A celebration of the life and reign of the notorious Empress of Salt of Fortune has brought the Cleric Chih and Almost Brilliant to the Palace of Gleaming Light in Anh, where Chih becomes intrigued with the forgotten stories of the little wives of the women’s quarter. Amid a forest of priceless robes and the seamsters’ chatter in the Hall of Needles, they learn of an attempt by one such wife to assassinate the empress during the tumultuous early days of her rule. Who was Sei of Ue County, and what could have driven her to so desperate and treasonous an attack? Was it jealousy over the stolen affections of another wife? Or revenge by the daughter of a conquered country against a tyrant? What begins as a line of embroidery on a discarded robe deepens into a mystery as Chih digs further into the labyrinthine politics of the women’s quarter—and the empire of Anh itself.",
-   "publisher": null,
-   "isbn13": "9781250386441",
-   "cover": "covers/9781250386441.jpg",
-   "labels": [
-    "Popular in Queer"
-   ],
-   "rank": 75,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
    "id": "9798217208975",
    "work": "h2738063",
    "title": "Miss Lambert Steps Aboard Danger",
@@ -1987,57 +1943,7 @@
    "labels": [
     "Popular in Crime"
    ],
-   "rank": 76,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "9781529969344",
-   "work": "h2633843",
-   "title": "Paradox Inc",
-   "subtitle": null,
-   "author": "Forrest Brazeal",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-19",
-   "release_precision": "day",
-   "genres": [
-    "Sci-Fi"
-   ],
-   "desc": "When Davis Kennedy interviews at a mysterious new startup called Paradox Inc., he’s startled to find the venue is in the past. Silicon Valley’s emerging “temporal engineering” sector has just cracked time travel, and companies are racing to exploit it for productivity hacks that would make Steve Jobs’s head spin. Despite initial hesitations, Davis takes the job—only to find himself at the center of a frenzied tech arms race to bring consumer time travel to market. As corporate recklessness fractures reality itself, Davis struggles to clean up his colleagues’ messes. Even worse, his billionaire founder isn’t just in it for the science—he has far more sinister plans. If he gains control of the future, it might already be too late to stop him. Told in a mockumentary style with rotating POVs, PARADOX INC. follows Davis; Gloria, an executive at a rival tech firm battling time travel-induced chaos; and Lena, a journalist profiling Paradox Inc.'s founder, only to uncover a much larger conspiracy.",
-   "publisher": null,
-   "isbn13": "9781529969344",
-   "cover": null,
-   "labels": [
-    "Popular in Sci-Fi"
-   ],
-   "rank": 77,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250339430",
-   "work": "h2570144",
-   "title": "A Song of Sugar Sparrows",
-   "subtitle": null,
-   "author": "Seanan McGuire",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-12",
-   "release_precision": "day",
-   "genres": [
-    "Horror"
-   ],
-   "desc": "Before there was Sumi, Promised Savior of Confection, there was Onishi Sumiko, a girl with no idea where she belonged. Onishi Sumiko was born to be an invisible girl. The second child of immigrant parents, overshadowed by her brother, she seemed destined for a life of quiet obedience, never breaking free of the path that had been chosen for her. Until a chance encounter with an impossible door sends her tumbling into a world of peppermint dreams and sugary nightmares, leaving her trapped in a candy-coated heart of darkness. Forced to adapt to the world of Confection, where the rules are as unpredictable as they are nonsensical, Sumiko must decide whether she’s going to be a meek, logical victim of her own fate―or whether she’s going to stand up and become the illogical, impossible hero she was always meant to be. Not all sweet dreams are safe ones, as Sumi will quickly discover for herself.",
-   "publisher": null,
-   "isbn13": "9781250339430",
-   "cover": "covers/9781250339430.jpg",
-   "labels": [
-    "Popular in Horror"
-   ],
-   "rank": 78,
+   "rank": 74,
    "sources": [
     "hc"
    ]
@@ -2063,6 +1969,109 @@
    "labels": [
     "Popular in Horror",
     "Popular in Thriller"
+   ],
+   "rank": 75,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250339430",
+   "work": "h2570144",
+   "title": "A Song of Sugar Sparrows",
+   "subtitle": null,
+   "author": "Seanan McGuire",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-12",
+   "release_precision": "day",
+   "genres": [
+    "Horror"
+   ],
+   "desc": "Before there was Sumi, Promised Savior of Confection, there was Onishi Sumiko, a girl with no idea where she belonged. Onishi Sumiko was born to be an invisible girl. The second child of immigrant parents, overshadowed by her brother, she seemed destined for a life of quiet obedience, never breaking free of the path that had been chosen for her. Until a chance encounter with an impossible door sends her tumbling into a world of peppermint dreams and sugary nightmares, leaving her trapped in a candy-coated heart of darkness. Forced to adapt to the world of Confection, where the rules are as unpredictable as they are nonsensical, Sumiko must decide whether she’s going to be a meek, logical victim of her own fate―or whether she’s going to stand up and become the illogical, impossible hero she was always meant to be. Not all sweet dreams are safe ones, as Sumi will quickly discover for herself.",
+   "publisher": null,
+   "isbn13": "9781250339430",
+   "cover": "covers/9781250339430.jpg",
+   "labels": [
+    "Popular in Horror"
+   ],
+   "rank": 76,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781662544675",
+   "work": "h2824396",
+   "title": "One of His",
+   "subtitle": null,
+   "author": "Alina Bellchambers",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-05",
+   "release_precision": "day",
+   "genres": [
+    "Gothic"
+   ],
+   "desc": "When an artist is kidnapped by a serial killer, she must navigate a deadly game of manipulation and murder to turn captor into captive in a twisted novel of psychological suspense. Eve Farrell is an artist who paints portraits of missing women. Her collection transforms the insensible into something beautiful. In them, her lover, Detective Chris Daniels, sees hope. The seductive serial killer preying on the London art scene sees something far darker. When he kidnaps Eve from a gallery opening, his plan is set in motion. Imprisoned in his basement lair, Eve is to paint portraits of his victims—before and after death—to create a macabre exhibit of his own. Together, they’ll make art like no one has ever seen. But as the remaining canvases fill up, Eve knows she’s running out of time. Between Eve and her captor, a twisted game of obsession, manipulation, and murder has just begun. But there can be only one winner. For Eve, survival and revenge are an art all their own.",
+   "publisher": null,
+   "isbn13": "9781662544675",
+   "cover": "covers/9781662544675.jpg",
+   "labels": [
+    "Popular in Gothic"
+   ],
+   "rank": 77,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250362964",
+   "work": "h2794270",
+   "title": "King of Masks",
+   "subtitle": null,
+   "author": "Petra Lord",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-26",
+   "release_precision": "day",
+   "genres": [
+    "Fantasy",
+    "Dark Fantasy",
+    "Queer"
+   ],
+   "desc": "The sequel to the instant New York Times bestselling dark fantasy novel, Queen of Faces, finds Ana and Nell on opposite sides of a brutal war, as an ancient horror returns. Perfect for fans of Leigh Bardugo, Brandon Sanderson, and R.F. Kuang. This deluxe edition features gorgeous gilded edges, stunning case foil, and striking printed endpapers! Anabelle Gage emerged from the ashes of Paragon Academy having done the impossible—slaying the infamous Black Wraith, and stealing her body. As Caimor and Shenten race toward all-out war, Ana will risk everything to save her loved ones caught in the crossfire. Her friend Korin has been imprisoned by a vicious Shenti warlord, and has only days to live. To save him from execution, Ana and her allies must cross rising seas and withstand enemies on all sides. Across the ocean, Nell Ebbridge is reunited with her father, Caimor's ruthless king, and find herself torn between her duty and her feelings for Ana. As she draws closer to dark truths, Nell must decide who she is willing to become—and who she is willing to sacrifice. Krakens prowl the seas and ancient horrors stir beneath the waves. As armies clash and loyalties fracture, Ana and Nell are set on a devastating collision course.",
+   "publisher": null,
+   "isbn13": "9781250362964",
+   "cover": "covers/9781250362964.jpg",
+   "labels": [
+    "Popular in Queer",
+    "Popular in Dark Fantasy"
+   ],
+   "rank": 78,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9780063596467",
+   "work": "h2735316",
+   "title": "Drive",
+   "subtitle": "A Memoir of Speed",
+   "author": "Christian Horner",
+   "series": null,
+   "series_no": null,
+   "release": "2027-02-16",
+   "release_precision": "day",
+   "genres": [
+    "Nonfiction"
+   ],
+   "desc": "A thrilling, candid and uncompromising memoir covering over twenty-years at the pinnacle of Formula 1, Drive sees Christian Horner, one of the sports biggest characters, take readers into the heart of Red Bull Racing as he reflects on his extraordinary career. For over twenty years Christian Horner built and ran Red Bull Racing, transforming a rookie team acquired for £1 into one of the leading forces in Formula 1. Inspired by the company's unofficial motto \"No Risk, No Fun,\" Horner's Red Bull rewrote the rulebook, broke longstanding records, won fourteen World Championship titles and created a global sporting franchise now worth billions. Drive tells that story. From Christian's childhood passion for speed to his career as a racing driver, to his appointment as the youngest team principal in F1 history. It exposes the incredible pressures of that role, the psychological demands negotiated during each race, and the instinctive decision-making required to win (and win again) in a sport of maximum risk with the very finest of margins. Vivid, candid and uncompromising, Horner captures the intense drama and high personal cost of pushing a team to the very limits of performance.",
+   "publisher": null,
+   "isbn13": "9780063596467",
+   "cover": "covers/9780063596467.jpg",
+   "labels": [
+    "Popular in Nonfiction"
    ],
    "rank": 79,
    "sources": [
@@ -2097,24 +2106,24 @@
    ]
   },
   {
-   "id": "9780063596467",
-   "work": "h2735316",
-   "title": "Drive",
-   "subtitle": "A Memoir of Speed",
-   "author": "Christian Horner",
+   "id": "9781668225097",
+   "work": "h2938613",
+   "title": "Galleria",
+   "subtitle": null,
+   "author": "Chuck Palahniuk",
    "series": null,
    "series_no": null,
-   "release": "2027-02-16",
+   "release": "2027-01-19",
    "release_precision": "day",
    "genres": [
-    "Nonfiction"
+    "Thriller"
    ],
-   "desc": "A thrilling, candid and uncompromising memoir covering over twenty-years at the pinnacle of Formula 1, Drive sees Christian Horner, one of the sports biggest characters, take readers into the heart of Red Bull Racing as he reflects on his extraordinary career. For over twenty years Christian Horner built and ran Red Bull Racing, transforming a rookie team acquired for £1 into one of the leading forces in Formula 1. Inspired by the company's unofficial motto \"No Risk, No Fun,\" Horner's Red Bull rewrote the rulebook, broke longstanding records, won fourteen World Championship titles and created a global sporting franchise now worth billions. Drive tells that story. From Christian's childhood passion for speed to his career as a racing driver, to his appointment as the youngest team principal in F1 history. It exposes the incredible pressures of that role, the psychological demands negotiated during each race, and the instinctive decision-making required to win (and win again) in a sport of maximum risk with the very finest of margins. Vivid, candid and uncompromising, Horner captures the intense drama and high personal cost of pushing a team to the very limits of performance.",
+   "desc": "On Earth, a young man named Grunt is searching for his father, a writer who has seemingly vanished off the face of the planet. But Grunt is convinced his father left behind clues in his writing. In a pulp magazine called Rockets Ho!!, Grunt discovers a curious series—Welcome2 Homestead1—that is out of this world, but something about it hits very close to home. Maybe Grunt has always been destined for bigger things. Homestead1 is perfect, where everyone is beautiful, fit, and smart. Where Bradbury9 and Ursula6 do calisthenics by the Fountain of Authors and children hop on the bus for field trips back to the home planet, gleefully learning to kill Earthlings. But when Tomisina8 goes missing on one of the field trips, Homestead1’s facade begins to crack. As Grunt creeps ever closer to finding his dad, and the leaders of Homestead1 frantically search for their missing colonist, things take a turn revealing that sometimes the facts are stranger than fiction.",
    "publisher": null,
-   "isbn13": "9780063596467",
-   "cover": "covers/9780063596467.jpg",
+   "isbn13": "9781668225097",
+   "cover": "covers/9781668225097.jpg",
    "labels": [
-    "Popular in Nonfiction"
+    "Popular in Thriller"
    ],
    "rank": 81,
    "sources": [
@@ -2122,26 +2131,78 @@
    ]
   },
   {
-   "id": "9781538758519",
-   "work": "h3001542",
-   "title": "The Murder Trial",
+   "id": "9780802168665",
+   "work": "h2578652",
+   "title": "Fabrications",
    "subtitle": null,
-   "author": "James Patterson",
+   "author": "Zachary Mason",
    "series": null,
    "series_no": null,
-   "release": "2026-11-23",
+   "release": "2026-12-01",
    "release_precision": "day",
    "genres": [
-    "Crime"
+    "Literary Fiction",
+    "Sci-Fi"
    ],
-   "desc": "",
+   "desc": "Far-sighted, darkly amusing, and haunting, Fabrications is a dazzling work of literary imagination told from the perspectives of various powerful artificial intelligences, influenced by Borges and Calvino, and for readers of Kazuo Ishiguro and Emily St. John Mandel In Fabrications, New York Times bestselling author and computer scientist Zachary Mason tells stories of an all-too-plausible near-future world molded and mediated by advanced artificial intelligence. Benevolent by design, literal by nature, and immensely powerful when unchained, these are not the chatbots of today’s world, but rather highly evolved yet surprisingly vulnerable beings who permeate nearly all aspects of human life. Their fates inexorably wrapped around those of the people they serve, the AIs communicate in milliseconds but watch the sweep of time unfold from the detached watchtower of immortality. The revelations Mason conjures from within these beings’ perspectives are brilliantly crafted and strikingly relevant. In “Kami”, AIs are assigned to represent natural phenomena, giving nature legal personhood and setting off a chain of high-stakes consequences. In “Ouroboros”, a hedge fund manager unleashes his AI from the usual constraints, allowing it to make him billions of dollars—when he dies, the program clones him several times over the centuries like a familiar left without a companion.",
    "publisher": null,
-   "isbn13": "9781538758519",
-   "cover": "covers/9781538758519.jpg",
+   "isbn13": "9780802168665",
+   "cover": "covers/9780802168665.jpg",
    "labels": [
-    "Popular in Crime"
+    "Popular in Sci-Fi"
    ],
    "rank": 82,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9798217189243",
+   "work": "h2756748",
+   "title": "Even Your Bones Would Do",
+   "subtitle": null,
+   "author": "Claire Schultz",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-12",
+   "release_precision": "day",
+   "genres": [
+    "Horror"
+   ],
+   "desc": "April Harker lives a small life in a small Massachusetts town, with small sums for the fairy stories she sells and small pleasures since her parents lost all their money in the 1929 crash. Until the day Julius Thackeray arrives. A man with an unsettling blue-black beard and excess wealth, Thackeray promises to marry April. To take her to his estate outside Boston, make her stories famous, show her the world. But April should know from her fairy stories that a man promising the world on one’s doorstep is too good to be believed. Thornwood House is a sprawling mansion in the middle of nowhere, with hallways that lead different places on different days and silent-footed servants keeping house. And someone—something—else. Spectral presences who leave lipstick-stained teacups in the library and drop the temperature in empty halls. Who haunt her nightmares. Who know the truth of Thornwood House. Drawn to one of these ghosts, a mysterious specter named Marie, April begins to find comfort in their presence. But when Thackeray entrusts April with the keys to a seemingly infinite number of rooms, the horrifying secrets at the heart of Thornwood House come to light. Trapped in a cycle of violence, April and Marie must escape their house of horrors—together or not at all. (https://www.penguinrandomhouse.com/books/807944/even-your-bones-would-do-by-claire-schultz/)",
+   "publisher": null,
+   "isbn13": "9798217189243",
+   "cover": "covers/9798217189243.jpg",
+   "labels": [
+    "Popular in Horror"
+   ],
+   "rank": 83,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9798217192823",
+   "work": "h2742447",
+   "title": "Villain Origin Story",
+   "subtitle": null,
+   "author": "Ruby Dixon",
+   "series": null,
+   "series_no": null,
+   "release": "2027-02-02",
+   "release_precision": "day",
+   "genres": [
+    "Fantasy",
+    "Dark Fantasy"
+   ],
+   "desc": "Everyone has their limit. Joslen just hit hers. Life has never been easy for a poor, uneducated village girl, especially one with a crooked back that has some villagers muttering she’s been cursed at birth. But when things in Joslen's life go from bad to progressively worse, it fills her with intense frustration. How does she fight back against an arranged marriage and a lifetime of misery if no one will even listen to her? What's a nice girl supposed to do? A brush with the handsome but dangerous Scourge King, the conqueror of her land, teaches her something important. It's time to stop being nice and start being ruthless. And the perfect person to show her how to be bad? The Scourge King himself, Vilos Saumien. But the maniacal half-demon overlord has a few stipulations. If Joslen wants to be his apprentice, she needs to play by his rules. She must agree to obey his unhinged commands, keep him entertained...oh, and let him seduce her. It's clear Vilos loves the thrill of the chase, and giving in will mean her downfall. Now Joslen has to figure out how to navigate the poisonous court, learn enough magic to thwart her enemies, and keep Vilos wanting more. Let the games begin!",
+   "publisher": null,
+   "isbn13": "9798217192823",
+   "cover": "covers/9798217192823.jpg",
+   "labels": [
+    "Popular in Dark Fantasy"
+   ],
+   "rank": 84,
    "sources": [
     "hc"
    ]
@@ -2168,82 +2229,28 @@
    "labels": [
     "Popular in Dark Fantasy"
    ],
-   "rank": 83,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "9781250362964",
-   "work": "h2794270",
-   "title": "King of Masks",
-   "subtitle": null,
-   "author": "Petra Lord",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-26",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy",
-    "Dark Fantasy",
-    "Queer"
-   ],
-   "desc": "The sequel to the instant New York Times bestselling dark fantasy novel, Queen of Faces, finds Ana and Nell on opposite sides of a brutal war, as an ancient horror returns. Perfect for fans of Leigh Bardugo, Brandon Sanderson, and R.F. Kuang. This deluxe edition features gorgeous gilded edges, stunning case foil, and striking printed endpapers! Anabelle Gage emerged from the ashes of Paragon Academy having done the impossible—slaying the infamous Black Wraith, and stealing her body. As Caimor and Shenten race toward all-out war, Ana will risk everything to save her loved ones caught in the crossfire. Her friend Korin has been imprisoned by a vicious Shenti warlord, and has only days to live. To save him from execution, Ana and her allies must cross rising seas and withstand enemies on all sides. Across the ocean, Nell Ebbridge is reunited with her father, Caimor's ruthless king, and find herself torn between her duty and her feelings for Ana. As she draws closer to dark truths, Nell must decide who she is willing to become—and who she is willing to sacrifice. Krakens prowl the seas and ancient horrors stir beneath the waves. As armies clash and loyalties fracture, Ana and Nell are set on a devastating collision course.",
-   "publisher": null,
-   "isbn13": "9781250362964",
-   "cover": "covers/9781250362964.jpg",
-   "labels": [
-    "Popular in Queer",
-    "Popular in Dark Fantasy"
-   ],
-   "rank": 84,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "9780802168665",
-   "work": "h2578652",
-   "title": "Fabrications",
-   "subtitle": null,
-   "author": "Zachary Mason",
-   "series": null,
-   "series_no": null,
-   "release": "2026-12-01",
-   "release_precision": "day",
-   "genres": [
-    "Literary Fiction",
-    "Sci-Fi"
-   ],
-   "desc": "Far-sighted, darkly amusing, and haunting, Fabrications is a dazzling work of literary imagination told from the perspectives of various powerful artificial intelligences, influenced by Borges and Calvino, and for readers of Kazuo Ishiguro and Emily St. John Mandel In Fabrications, New York Times bestselling author and computer scientist Zachary Mason tells stories of an all-too-plausible near-future world molded and mediated by advanced artificial intelligence. Benevolent by design, literal by nature, and immensely powerful when unchained, these are not the chatbots of today’s world, but rather highly evolved yet surprisingly vulnerable beings who permeate nearly all aspects of human life. Their fates inexorably wrapped around those of the people they serve, the AIs communicate in milliseconds but watch the sweep of time unfold from the detached watchtower of immortality. The revelations Mason conjures from within these beings’ perspectives are brilliantly crafted and strikingly relevant. In “Kami”, AIs are assigned to represent natural phenomena, giving nature legal personhood and setting off a chain of high-stakes consequences. In “Ouroboros”, a hedge fund manager unleashes his AI from the usual constraints, allowing it to make him billions of dollars—when he dies, the program clones him several times over the centuries like a familiar left without a companion.",
-   "publisher": null,
-   "isbn13": "9780802168665",
-   "cover": "covers/9780802168665.jpg",
-   "labels": [
-    "Popular in Sci-Fi"
-   ],
    "rank": 85,
    "sources": [
     "hc"
    ]
   },
   {
-   "id": "9781250429391",
-   "work": "h2704376",
-   "title": "Bad Honeymoon",
-   "subtitle": null,
-   "author": "Jessie Garcia",
+   "id": "9781799516200",
+   "work": "h3012114",
+   "title": "Absolute Batman, Vol. 4",
+   "subtitle": "The Straw Man",
+   "author": "Scott Snyder",
    "series": null,
    "series_no": null,
-   "release": "2027-01-19",
+   "release": "2027-03-02",
    "release_precision": "day",
    "genres": [
     "Horror"
    ],
-   "desc": "In search of a ratings hit, TV reporter Becca Larson flies to Florida to cover what should be a simple story: a newlywed couple’s honeymoon gone wrong by a nightmare hotel stay. Eve Schmidt’s story is compelling, disturbing, and sure to entice viewers. Becca meets with Eve, plans the shoot, and lines everything up for the next day. The story is off to the perfect start. Then, Eve goes silent. Calls go unanswered, emails bounce back. With no story and no explanation, Becca heads home, embarrassed and bracing herself to explain the failure to her boss. What she doesn’t know is there’s been a murder. When police show up at her door, everything Becca thought she knew snaps into terrifying focus. A woman is dead. Eve has vanished. And the evidence suggests Becca may have been involved. This isn’t just a story about a bad honeymoon anymore. As suspicion turns toward Becca, every decision she made in pursuit of the segment is under scrutiny, and the more she tries to explain herself, the more it seems to implicate her. With her career unraveling, her credibility in question, and her marriage straining under the weight of doubt, Becca must find a way to clear her name before this story defines her for good. Bad Honeymoon. Sometimes the best stories bring out the worst in people...",
+   "desc": "Driven by the devastating fallout of Ark M, Bruce Wayne pushes himself deeper into his mission than ever before. But even with trusted allies at his side, Batman’s growing isolation leaves him vulnerable as new dangers emerge from Gotham’s darkest corners. When a terrifying new incarnation of Scarecrow unleashes a campaign of fear across the city, old alliances fracture, hidden truths are uncovered, and familiar faces are transformed in shocking new ways. This volume also introduces the Absolute Robins—new interpretations of Dick Grayson, Jason Todd, Tim Drake, Stephanie Brown, and Duke Thomas—as Scott Snyder and Nick Dragotta continue to expand the world of one of comics’ most acclaimed and bestselling modern series. Collects Absolute Batman #19-25.",
    "publisher": null,
-   "isbn13": "9781250429391",
-   "cover": "covers/9781250429391.jpg",
+   "isbn13": "9781799516200",
+   "cover": "covers/9781799516200.jpg",
    "labels": [
     "Popular in Horror"
    ],
@@ -2253,26 +2260,76 @@
    ]
   },
   {
-   "id": "9798217189243",
-   "work": "h2756748",
-   "title": "Even Your Bones Would Do",
+   "id": "h2865387",
+   "work": "h2865387",
+   "title": "The Saint of Silence",
    "subtitle": null,
-   "author": "Claire Schultz",
+   "author": "Heba Al-Wasity",
    "series": null,
    "series_no": null,
-   "release": "2027-01-12",
+   "release": "2027-04-06",
    "release_precision": "day",
    "genres": [
-    "Horror"
+    "Gothic"
    ],
-   "desc": "April Harker lives a small life in a small Massachusetts town, with small sums for the fairy stories she sells and small pleasures since her parents lost all their money in the 1929 crash. Until the day Julius Thackeray arrives. A man with an unsettling blue-black beard and excess wealth, Thackeray promises to marry April. To take her to his estate outside Boston, make her stories famous, show her the world. But April should know from her fairy stories that a man promising the world on one’s doorstep is too good to be believed. Thornwood House is a sprawling mansion in the middle of nowhere, with hallways that lead different places on different days and silent-footed servants keeping house. And someone—something—else. Spectral presences who leave lipstick-stained teacups in the library and drop the temperature in empty halls. Who haunt her nightmares. Who know the truth of Thornwood House. Drawn to one of these ghosts, a mysterious specter named Marie, April begins to find comfort in their presence. But when Thackeray entrusts April with the keys to a seemingly infinite number of rooms, the horrifying secrets at the heart of Thornwood House come to light. Trapped in a cycle of violence, April and Marie must escape their house of horrors—together or not at all. (https://www.penguinrandomhouse.com/books/807944/even-your-bones-would-do-by-claire-schultz/)",
+   "desc": "A young immigrant who can see the dead must find the place she most belongs—both in life and in love—as she navigates the underworld with a haunted, handsome man, in the second book of the gothic fantasy trilogy that began with Weavingshaw. Things are looking grim for Leena Al-Sayer after she was trapped in the demon world with a dying Bram St. Silas. But Leena is nothing if not resourceful—and determined. Being a stranger in a strange land is far from a new experience for her, and she is ready to do anything it takes to save the life of the man she has grown to love. But the deadly forces of the Wake are after her. For she and Bram now possess the red diary of the Avons—the artifact the Wake have been desperately seeking. Within its pages lies the key to the location of a powerful object: one that will let demons move freely between their realm and the human world—and will enable Leena to break Bram free of his lifetime indenture. With enemies closing in, Leena and Bram must do everything in their power to find the object before the Wake—or risk watching their entire world fall into ruin.",
    "publisher": null,
-   "isbn13": "9798217189243",
-   "cover": "covers/9798217189243.jpg",
+   "isbn13": null,
+   "cover": null,
    "labels": [
-    "Popular in Horror"
+    "Popular in Gothic"
    ],
    "rank": 87,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781496755445",
+   "work": "h2789079",
+   "title": "Beneath, It Sleeps",
+   "subtitle": "Deluxe Stenciled Edges",
+   "author": "Maria Tureaud",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-26",
+   "release_precision": "day",
+   "genres": [
+    "Gothic"
+   ],
+   "desc": "For readers of Slewfoot, Weyward, and The Year of the Witching, a lush, gripping Gothic novel set in 18th century Ireland, as young woman on the run from her past goes undercover within the infamous Hellfire Club, a remote lodge mired in rumors of Devil-worship and depravity . . . Charlotte “Lotty” Boyle fled to Dublin to escape the clutches of a powerful duke. She’s found some measure of protection working as the accountant for Dorcas Kelly—the city’s most notorious brothel keeper. But now, with the duke hot on her heels, Lotty needs another refuge, and Dorcas has just the place in mind. Dorcas wants Lotty to act as her spy while posing as a servant at the Hellfire Club. The very name evokes a strange dread. Nestled deep in the mountains, the old hunting lodge is rented out for secret meetings where rakish gentlemen indulge their tastes for debauchery. But from the moment she arrives, Lotty senses more at play here than human vices. The locals talk of banshees and forest spirits, and in her nightmares, Lotty is visited by a púca—a terrifying shapeshifter of Irish folklore. It is said that those who flock to the Hellfire Club dabble in satanic rituals and sacrifices. What those men don’t know, and what Lotty begins to understand, is that something far more ancient sleeps beneath the lodge—an elemental power unafraid to wage war with the Devil himself. Now, as dark magics collide, that power will awaken, eager to appease its vengeance at any price . . .",
+   "publisher": null,
+   "isbn13": "9781496755445",
+   "cover": "covers/9781496755445.jpg",
+   "labels": [
+    "Popular in Gothic"
+   ],
+   "rank": 88,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781538777374",
+   "work": "h2902259",
+   "title": "Record Lows",
+   "subtitle": null,
+   "author": "CJ Green",
+   "series": null,
+   "series_no": null,
+   "release": "2027-01-05",
+   "release_precision": "day",
+   "genres": [
+    "Thriller"
+   ],
+   "desc": "It’s 1977 and in the town of Oneira, New York, a blizzard is gathering force… Harmon Pond, editor-in-chief of the local newspaper, is struggling to keep afloat amid mounting debt and vanishing ad revenue. So when the creditor who’s been secretly funding him vanishes without a trace, Harmon thinks it’s his lucky break. Meanwhile, his eldest daughter, Teresa—the paper’s ambitious intern—sees a story that could make her name. But for Harmon’s devout Italian American wife, Pauline, the disappearance stirs up memories of a childhood she has tried hard to put behind her, and secrets she would prefer to keep buried. With the parents tangled in their own concerns and Teresa relentlessly searching for answers, no one notices that middle-child Fran has developed a habit of sneaking out at night, and Lonnie, the youngest, is taking dangerous risks of his own. As the manhunt intensifies, and the snowstorm builds into one of the worst in history, the Pond family must find a way to accept the truth, and each other, before they lose themselves forever. In a dazzling debut that Rumaan Alam calls \"gripping (and funny) and beautifully written,” Record Lows announces CJ Green as a thrilling new American voice.",
+   "publisher": null,
+   "isbn13": "9781538777374",
+   "cover": "covers/9781538777374.jpg",
+   "labels": [
+    "Popular in Thriller"
+   ],
+   "rank": 89,
    "sources": [
     "hc"
    ]
@@ -2300,32 +2357,7 @@
     "Popular in Horror",
     "Popular in Thriller"
    ],
-   "rank": 88,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "h2865387",
-   "work": "h2865387",
-   "title": "The Saint of Silence",
-   "subtitle": null,
-   "author": "Heba Al-Wasity",
-   "series": null,
-   "series_no": null,
-   "release": "2027-04-06",
-   "release_precision": "day",
-   "genres": [
-    "Gothic"
-   ],
-   "desc": "A young immigrant who can see the dead must find the place she most belongs—both in life and in love—as she navigates the underworld with a haunted, handsome man, in the second book of the gothic fantasy trilogy that began with Weavingshaw. Things are looking grim for Leena Al-Sayer after she was trapped in the demon world with a dying Bram St. Silas. But Leena is nothing if not resourceful—and determined. Being a stranger in a strange land is far from a new experience for her, and she is ready to do anything it takes to save the life of the man she has grown to love. But the deadly forces of the Wake are after her. For she and Bram now possess the red diary of the Avons—the artifact the Wake have been desperately seeking. Within its pages lies the key to the location of a powerful object: one that will let demons move freely between their realm and the human world—and will enable Leena to break Bram free of his lifetime indenture. With enemies closing in, Leena and Bram must do everything in their power to find the object before the Wake—or risk watching their entire world fall into ruin.",
-   "publisher": null,
-   "isbn13": null,
-   "cover": null,
-   "labels": [
-    "Popular in Gothic"
-   ],
-   "rank": 89,
+   "rank": 90,
    "sources": [
     "hc"
    ]
@@ -2350,7 +2382,7 @@
    "labels": [
     "Popular in Crime"
    ],
-   "rank": 90,
+   "rank": 91,
    "sources": [
     "hc"
    ]
@@ -2374,32 +2406,6 @@
    "cover": "covers/9781250337634.jpg",
    "labels": [
     "Popular in Crime"
-   ],
-   "rank": 91,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
-   "id": "9798217192823",
-   "work": "h2742447",
-   "title": "Villain Origin Story",
-   "subtitle": null,
-   "author": "Ruby Dixon",
-   "series": null,
-   "series_no": null,
-   "release": "2027-02-02",
-   "release_precision": "day",
-   "genres": [
-    "Fantasy",
-    "Dark Fantasy"
-   ],
-   "desc": "Everyone has their limit. Joslen just hit hers. Life has never been easy for a poor, uneducated village girl, especially one with a crooked back that has some villagers muttering she’s been cursed at birth. But when things in Joslen's life go from bad to progressively worse, it fills her with intense frustration. How does she fight back against an arranged marriage and a lifetime of misery if no one will even listen to her? What's a nice girl supposed to do? A brush with the handsome but dangerous Scourge King, the conqueror of her land, teaches her something important. It's time to stop being nice and start being ruthless. And the perfect person to show her how to be bad? The Scourge King himself, Vilos Saumien. But the maniacal half-demon overlord has a few stipulations. If Joslen wants to be his apprentice, she needs to play by his rules. She must agree to obey his unhinged commands, keep him entertained...oh, and let him seduce her. It's clear Vilos loves the thrill of the chase, and giving in will mean her downfall. Now Joslen has to figure out how to navigate the poisonous court, learn enough magic to thwart her enemies, and keep Vilos wanting more. Let the games begin!",
-   "publisher": null,
-   "isbn13": "9798217192823",
-   "cover": "covers/9798217192823.jpg",
-   "labels": [
-    "Popular in Dark Fantasy"
    ],
    "rank": 92,
    "sources": [
@@ -2487,31 +2493,6 @@
    ]
   },
   {
-   "id": "9781496755445",
-   "work": "h2789079",
-   "title": "Beneath, It Sleeps",
-   "subtitle": "Deluxe Stenciled Edges",
-   "author": "Maria Tureaud",
-   "series": null,
-   "series_no": null,
-   "release": "2027-01-26",
-   "release_precision": "day",
-   "genres": [
-    "Gothic"
-   ],
-   "desc": "For readers of Slewfoot, Weyward, and The Year of the Witching, a lush, gripping Gothic novel set in 18th century Ireland, as young woman on the run from her past goes undercover within the infamous Hellfire Club, a remote lodge mired in rumors of Devil-worship and depravity . . . Charlotte “Lotty” Boyle fled to Dublin to escape the clutches of a powerful duke. She’s found some measure of protection working as the accountant for Dorcas Kelly—the city’s most notorious brothel keeper. But now, with the duke hot on her heels, Lotty needs another refuge, and Dorcas has just the place in mind. Dorcas wants Lotty to act as her spy while posing as a servant at the Hellfire Club. The very name evokes a strange dread. Nestled deep in the mountains, the old hunting lodge is rented out for secret meetings where rakish gentlemen indulge their tastes for debauchery. But from the moment she arrives, Lotty senses more at play here than human vices. The locals talk of banshees and forest spirits, and in her nightmares, Lotty is visited by a púca—a terrifying shapeshifter of Irish folklore. It is said that those who flock to the Hellfire Club dabble in satanic rituals and sacrifices. What those men don’t know, and what Lotty begins to understand, is that something far more ancient sleeps beneath the lodge—an elemental power unafraid to wage war with the Devil himself. Now, as dark magics collide, that power will awaken, eager to appease its vengeance at any price . . .",
-   "publisher": null,
-   "isbn13": "9781496755445",
-   "cover": "covers/9781496755445.jpg",
-   "labels": [
-    "Popular in Gothic"
-   ],
-   "rank": 96,
-   "sources": [
-    "hc"
-   ]
-  },
-  {
    "id": "9781662533839",
    "work": "h3079743",
    "title": "Between Breaths",
@@ -2531,7 +2512,85 @@
    "labels": [
     "Popular in Nonfiction"
    ],
+   "rank": 96,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781419792694",
+   "work": "h2447256",
+   "title": "He Always Comes Back",
+   "subtitle": "A Novel",
+   "author": "Elle Engel",
+   "series": null,
+   "series_no": null,
+   "release": "2027-02-23",
+   "release_precision": "day",
+   "genres": [
+    "Horror",
+    "Gothic"
+   ],
+   "desc": "A year after surviving the massacre that claimed six of her friends, Billie Danvers is still drowning in guilt, dodging the morbid curiosity of strangers, and searching for answers about that fatal night. But when the killer who upended her life, Carson Cutler, resurfaces and attacks her adoptive family, Billie learns a terrifying truth: she's a Kirkbride, the youngest daughter in a bloodline of women hunted by Cutler for generations. Every few years, he returns to the Kirkbride family to finish what he started. He kills everyone around them and leaves the Kirkbride women alive to suffer—at least until the next attack. Determined to break the cycle, Billie and her adoptive sister Lulu head to Kirktown, Billie's ancestral home turned true-crime tourist trap, in search of answers. But the deeper they dig into the Kirkbride history, the clearer it becomes that Cutler's legacy runs deeper—and darker—than anyone imagined. Chilling and razor sharp, He Always Comes Back is a smart, propulsive slasher about family, infamy, and the monsters we make of both killers and survivors.",
+   "publisher": null,
+   "isbn13": "9781419792694",
+   "cover": "covers/9781419792694.jpg",
+   "labels": [
+    "Popular in Gothic"
+   ],
    "rank": 97,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9781250478580",
+   "work": "h2991039",
+   "title": "It Takes a Village",
+   "subtitle": null,
+   "author": "Alyssa Cole",
+   "series": null,
+   "series_no": null,
+   "release": "2027-02-09",
+   "release_precision": "day",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ],
+   "desc": "It was too good to be true. Eboni Goodman has earned her Master's in Social Work... only to be stuck delivering groceries. So when she lands a position as Administrator for an experimental village designed to reduce homelessness, she's thrilled. Her stubborn optimism has finally borne frult, and she is ready to change lives-starting with her own. Except the South Jersey town isn't exactly welcoming of their new neighbors. Eboni is determined to prove the program works, even when the hostility outside the gates is nothing compared to the glitches happening Inside the village. And the only person she can rely on is Michael, a broody security guard and former local who's only recently returned to town. As the town's buried history comes to light and strange occurances stack up, cracks begin to show in the organization's philanthropic facade. Eboni and Michael are pulled into a web of intrigue that threatens not just the program but everyone living there. After all, It takes a village.....",
+   "publisher": null,
+   "isbn13": "9781250478580",
+   "cover": "covers/9781250478580.jpg",
+   "labels": [
+    "Popular in Thriller",
+    "Popular in Crime"
+   ],
+   "rank": 98,
+   "sources": [
+    "hc"
+   ]
+  },
+  {
+   "id": "9798892428620",
+   "work": "h2798679",
+   "title": "The Windowman",
+   "subtitle": null,
+   "author": "Christopher Goffard",
+   "series": null,
+   "series_no": null,
+   "release": "2026-12-08",
+   "release_precision": "day",
+   "genres": [
+    "Crime"
+   ],
+   "desc": "An accused LA serial killer disappears after being released on appeal, triggering a nationwide manhunt and descent into obsession that will thrill fans of Elmore Leonard and James Ellroy. With a series of occult slayings, a killer known as “the Windowman” terrorizes Southern California and sends the media into overdrive. Damon Midnight goes down for the crimes, but a botched prosecution sets him free. As he starts a new life in an idyllic suburb, he vanishes—and three intertwining narratives explore his public and private faces. Annabelle Picolini is the Orange County schoolteacher who loves him. Harlan Crumb is the tormented prosecutor who is hunting him. Blaire Belmont is the hapless method actor who wants to be him—at least long enough for his breakout movie role. As they orbit around the mystery of Damon Midnight, clues to his fate begin to emerge. Blending suspense and gallows humor, The Windowman is a twisty psychological crime novel that casts a wry glance at the American fixation on killers and fame.",
+   "publisher": null,
+   "isbn13": "9798892428620",
+   "cover": "covers/9798892428620.jpg",
+   "labels": [
+    "Popular in Crime"
+   ],
+   "rank": 99,
    "sources": [
     "hc"
    ]
@@ -2556,7 +2615,7 @@
    "labels": [
     "Popular in Nonfiction"
    ],
-   "rank": 98,
+   "rank": 100,
    "sources": [
     "hc"
    ]
